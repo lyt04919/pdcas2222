@@ -1,0 +1,12 @@
+# NetBeans build folders
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+/nbsupport/
+/nbproject/genfiles.properties
+
+# Logs and temporary files
+*.log
+*.class
+.DS_Store
